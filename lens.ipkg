@@ -1,5 +1,5 @@
 package lens
-version = 0.3.0
+version = 0.3.1
 
 brief = "Batteries-included profunctor optics"
 
@@ -9,7 +9,6 @@ license = "MIT"
 sourcedir = "src"
 readme = "README.md"
 
-langversion >= 0.6.0
 depends = profunctors >= 1.1.2,
           elab-util >= 0.6.0
 
