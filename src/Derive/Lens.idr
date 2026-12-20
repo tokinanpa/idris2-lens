@@ -24,7 +24,7 @@ parameters (o : LensOptions)
   ldef (BA x _ _) =
     let fld := toField $ argName x
         nme := lname fld
-        u   := update [ISetField [nameStr fld] `(y)] `(x)
+        u   := update [ISetField [fld] `(y)] `(x)
      in def nme [patClause (var nme) `(lens ~(var fld) $ \x,y => ~(u))]
 
 
